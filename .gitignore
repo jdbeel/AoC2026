@@ -1,0 +1,12 @@
+# Build output
+dist-newstyle/
+.stack-work/
+.ghc.environment.*
+cabal.project.local*
+*.o
+*.hi
+*.exe
+
+# Puzzle text and inputs (AoC asks that these not be published)
+inputs/*
+!inputs/.gitkeep
