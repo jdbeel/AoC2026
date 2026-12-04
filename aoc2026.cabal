@@ -16,6 +16,7 @@ library
         Day
         Days
         Days.Day01
+        Days.Day02
     build-depends:
         containers,
         unordered-containers,
